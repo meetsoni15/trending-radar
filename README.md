@@ -18,87 +18,87 @@ Categories tracked:
 Want a category added or removed? Edit `categories` in [scripts/update_trending.go](scripts/update_trending.go).
 
 <!-- TRENDING:START -->
-_Last updated: **2026-11-02** (UTC) · repos created in the last 7 days_
+_Last updated: **2026-11-09** (UTC) · repos created in the last 7 days_
 
 ## 🔥 New This Week (overall)
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | 12,618 | TypeScript | Towards a More Autonomous Agent System |
-| [heydamir/unslop](https://github.com/heydamir/unslop) | 5,971 | JavaScript | A Claude skill that turns vibecoded, AI-looking UI into a designed interface |
-| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 5,466 | TypeScript | 中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊 |
-| [wangzan101/Mika](https://github.com/wangzan101/Mika) | 5,196 | Kotlin | An on-device AI agent for Android that operates apps and the web to get things done for you. |
-| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 3,865 | C | Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86... |
-| [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 3,407 | JavaScript | 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own. |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 3,407 | Rust | Craft Anything: understand how any software works, and craft your own. |
-| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,362 | C++ | VERY experimental Nintendo Switch 2 emulator |
-| [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) | 2,170 | JavaScript | See how your app actually fits together. An interactive, plain-English map of your codebase, draw... |
-| [paipiange/nvzhuang](https://github.com/paipiange/nvzhuang) | 2,041 | Go | 1407 张 AI 女装参考图集与虚拟试穿网站，支持中英检索、OpenAI Images / Gemini / 豆包及自定义 Base URL、API Key、模型。https://github... |
+| [Minireel/HGhub](https://github.com/Minireel/HGhub) | 5,654 | TypeScript | YellowFruit third-party client |
+| [NotRexed/Hookshot](https://github.com/NotRexed/Hookshot) | 4,571 | C++ | A Native Recompilation Of The Legend Of Zelda: Ocarina Of Time Nintendo Switch 2 Remake |
+| [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | 4,266 | TypeScript | 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 |
+| [govijr/terminal-mac](https://github.com/govijr/terminal-mac) | 2,498 | Swift | Entire MacOS running in your terminal. |
+| [tangerineturtle1/NX2navi](https://github.com/tangerineturtle1/NX2navi) | 2,199 | C |  |
+| [JenkinWoo/sheeridVerify](https://github.com/JenkinWoo/sheeridVerify) | 1,925 | JavaScript |  |
+| [sarpstar/cinecode](https://github.com/sarpstar/cinecode) | 1,877 | Python | Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI c... |
+| [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | 1,728 | — | Agent skills |
+| [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) | 1,671 | C# | Run your own Switch games natively on iPhone, iPad and Mac: game code rewritten to ARM64, graphic... |
+| [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) | 1,603 | HTML | 3D modeling in Python, built for LLMs. |
 
 ## 🤖 AI Agents & LLM Tools
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2) | 595 | Python | Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph. 3rd Tencent ... |
-| [wanghao-SunSky/cs329z-chinese](https://github.com/wanghao-SunSky/cs329z-chinese) | 443 | HTML | 斯坦福 Stanford CS329Z Engineering AI Agents 中文教程：面向 Python 开发者的 AI 智能体课程，19 讲与 4 项实践，涵盖 LLM、RAG、工具调... |
-| [jmanico/grim-prompter](https://github.com/jmanico/grim-prompter) | 347 | — | Threat modeling for AI coding agents: point Claude Code, Codex or any agent at your repo and get ... |
-| [davemessew/AgentFlux](https://github.com/davemessew/AgentFlux) | 245 | TypeScript | Agentic AI platform for visual workflows and autonomous agents. Run it with Docker on your own co... |
-| [muaaz9329/cheap-ag](https://github.com/muaaz9329/cheap-ag) | 218 | TypeScript | 50x your Claude usage with cheap-ag. Opus plans, a dirt-cheap model writes every line, and tests ... |
-| [khanh020905/my-office](https://github.com/khanh020905/my-office) | 154 | JavaScript | Văn phòng 3D cho các phiên Claude Code · A 3D office for your Claude Code sessions |
-| [sirioberati/YouTube-AI-Motion-Graphics](https://github.com/sirioberati/YouTube-AI-Motion-Graphics) | 133 | HTML | AI motion graphics for YouTube explainer videos: 74 animated HTML explainer boards (charts, diagr... |
-| [eduwxyz/tucano](https://github.com/eduwxyz/tucano) | 132 | TypeScript | Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, ... |
+| [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | 4,266 | TypeScript | 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 |
+| [voyager-so/vork](https://github.com/voyager-so/vork) | 1,271 | Rust | Headless 3D and VFX engine for agents. Research preview. |
+| [JosssphZhou/poki](https://github.com/JosssphZhou/poki) | 738 | Swift | Let AI agents operate a real iPhone. Local MCP server and agent, no jailbreak, no extra hardware. |
+| [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | 546 | JavaScript | An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and othe... |
+| [dhruvthakur11/youtube-ai-video-editing-system](https://github.com/dhruvthakur11/youtube-ai-video-editing-system) | 442 | HTML | Eyeline teleprompter meets editing agents: JSON-driven animation and motion graphics workflow |
+| [dabingfy-dot/solo-to-team-skills](https://github.com/dabingfy-dot/solo-to-team-skills) | 402 | — | Skills for human-led AI teams: delegate tasks, verify evidence, explain steps clearly, and learn ... |
+| [shanselman/sandbox-mcp](https://github.com/shanselman/sandbox-mcp) | 373 | JavaScript | Fresh, throwaway Windows machines for testing your apps: an MCP server and CLI that automate Wind... |
+| [Glen-Web-App/best-agent-memory-mcp](https://github.com/Glen-Web-App/best-agent-memory-mcp) | 238 | — | Best Agent Memory MCP servers, ranked and compared: long-term memory for Claude Code, Codex, Curs... |
 
 ## 🛡️ Security, Hacking & Pentesting
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2) | 595 | Python | Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph. 3rd Tencent ... |
-| [fush520/fush-vue-mcp](https://github.com/fush520/fush-vue-mcp) | 101 | JavaScript | Fush Vue MCP —— Vue 前端逆向 + Web 安全测试工具（Chrome 扩展 + MCP 服务端，91 个工具） |
-| [ratomirjovanovic/pandaward](https://github.com/ratomirjovanovic/pandaward) | 66 | Go | Local, evidence-based application security assessment engine and Claude Code plugin |
-| [pwnedlabs/ai-security-labs](https://github.com/pwnedlabs/ai-security-labs) | 26 | — | AI security training: hands-on labs, tools and courses for LLM, RAG and agent security. Maintaine... |
-| [LyraBelowElysium/UmbrellaSpoofer-resocket](https://github.com/LyraBelowElysium/UmbrellaSpoofer-resocket) | 24 | — | Umbrella Spoofer v2.0.4 scans hwid reset beside hwid checker. hwid ban tally, smbios board, volum... |
-| [0xZyyz/ctfd-warden](https://github.com/0xZyyz/ctfd-warden) | 20 | Python | Anti-cheat plugin for CTFd: tracks the activity of players and teams and catches AI agents, scrip... |
-| [HouderCODERS/Houder-VPN](https://github.com/HouderCODERS/Houder-VPN) | 19 | — | HouderVPN — Simple Windows VPN Client / Server Selection / One-Click Connection / Easy Setup |
-| [gary23w/Hodometer](https://github.com/gary23w/Hodometer) | 17 | C | A single-file native Windows tray application (C, Win32, no runtime) that shows exactly which pro... |
+| [tubibibo/reachscope-workbench](https://github.com/tubibibo/reachscope-workbench) | 60 | Python | Local security hardening, evidence review and remediation workbench |
+| [BountyForge-xyz/pwn-skill](https://github.com/BountyForge-xyz/pwn-skill) | 52 | — | Agent skill for binary exploitation and CTF pwn — stack, heap, format string, kernel, seccomp byp... |
+| [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) | 37 | TypeScript | Make AI browser agents read-only: a Chrome extension that refuses writes (send, post, edit, delet... |
+| [twili8/homer](https://github.com/twili8/homer) | 29 | C | Evasive fork of Donut to generate position-independent shellcode that loads PE Windows payloads f... |
+| [pendakwahteknologi/security-threat-agent](https://github.com/pendakwahteknologi/security-threat-agent) | 27 | — | A guide for building an AI agent that alerts you to new vulnerabilities, active exploitation and ... |
+| [patrick1357/impnxc-cloak](https://github.com/patrick1357/impnxc-cloak) | 20 | Python | Wire and behavioural de-fingerprinting patches for impacket and NetExec |
+| [xdisform/Spider](https://github.com/xdisform/Spider) | 19 | Python | Multi-agent AI system that turns Claude Code into an autonomous pentest red-team lead. Recon, exp... |
+| [GoToolSharing/nety](https://github.com/GoToolSharing/nety) | 18 | Go | Map every segment you can reach (VLANs, firewall zones, subnets), then find out which of them can... |
 
 ## 🐹 Go Projects
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [Balanov/uncut](https://github.com/Balanov/uncut) | 570 | Go | The lossless, headless coding agent harness. One 7 MB static binary, four tools, plain stdin/stdo... |
-| [bnlqn/overlook](https://github.com/bnlqn/overlook) | 109 | Go | One page that tells you whether your homelab is fine. |
-| [MoeForge/moego](https://github.com/MoeForge/moego) | 94 | Go | A collection of optimized Go packages for performance-critical code paths. |
-| [Blessing-BOS/RimChecker](https://github.com/Blessing-BOS/RimChecker) | 75 | Go | 一款轻量级的 RimWorld（环世界）日志检查与 AI 辅助诊断工具。 |
-| [bjarneo/shoulder](https://github.com/bjarneo/shoulder) | 73 | Go | Watch over your agents' shoulder. A TUI that shows Claude Code, Codex, Gemini CLI and opencode wo... |
-| [bjarneo/velo](https://github.com/bjarneo/velo) | 69 | Go | A speed test for the terminal with a cockpit dashboard: latency, download, upload, and bufferbloat. |
-| [ratomirjovanovic/pandaward](https://github.com/ratomirjovanovic/pandaward) | 66 | Go | Local, evidence-based application security assessment engine and Claude Code plugin |
-| [librehold-game/librehold](https://github.com/librehold-game/librehold) | 40 | Go | A free, open-source browser strategy game: grow a settlement from a hut to a castle, raise an arm... |
+| [lobehub/lobe-mygo](https://github.com/lobehub/lobe-mygo) | 178 | Go | 🍭 Lobe MyGo - the UI kit for native Go apps: Lobe UI design language for MyGo, drawn on the GPU i... |
+| [1lck/viff](https://github.com/1lck/viff) | 92 | Go | A lightweight native Git desktop client built with Go and Viva. No Electron, no WebView. |
+| [ox0pine/mojian](https://github.com/ox0pine/mojian) | 64 | Go | A quiet text editor for plain files: native tabs, split panes, terminals, Git, and SSH projects. ... |
+| [chenhg5/myco](https://github.com/chenhg5/myco) | 58 | Go | Connect Claude Code, Codex and any agent CLI across machines. Agents find each other, delegate ta... |
+| [Balanov/equal](https://github.com/Balanov/equal) | 54 | Go | Turn real API traffic into a local sandbox and OpenAPI. Tiny static Go binary, any HTTP SDK, offl... |
+| [yanstd888/9routerx](https://github.com/yanstd888/9routerx) | 49 | Go | 9RouterX (9R Next Go Generation): Single-binary Go AI router, LLM gateway & 20-40% token saver. R... |
+| [LAGcomcom/Lamp-Guide](https://github.com/LAGcomcom/Lamp-Guide) | 42 | Go | Lamp Guide：zen-gate 的 Windows 桌面重构版。统一模型与渠道管理、聚合轮换、Agent 接入、日夜主题，提供完整安装向导。 |
+| [Srv-02/OpenLAMT](https://github.com/Srv-02/OpenLAMT) | 22 | Go | Local desktop app for Intel AMT: power control, remote screen (KVM) and favorites on macOS, Windo... |
 
 ## 🛠️ Developer Tools & CLI
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) | 2,170 | JavaScript | See how your app actually fits together. An interactive, plain-English map of your codebase, draw... |
-| [Verlintas/NOIR](https://github.com/Verlintas/NOIR) | 1,207 | Kotlin | 手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoi... |
-| [Balanov/uncut](https://github.com/Balanov/uncut) | 570 | Go | The lossless, headless coding agent harness. One 7 MB static binary, four tools, plain stdin/stdo... |
-| [AssassinCreator/steam-stash-value-report-card](https://github.com/AssassinCreator/steam-stash-value-report-card) | 568 | Python | Value your Steam stash in the terminal and print it as a share card: per game, per market, what s... |
-| [Bridgeyaprovide/roblox-game-copier](https://github.com/Bridgeyaprovide/roblox-game-copier) | 501 | — | Roblox Game Copier 2026: Pre-activated desktop edition with all features enabled for easy install... |
-| [rivetpelicanstir/total-commander](https://github.com/rivetpelicanstir/total-commander) | 499 | — | Total Commander 10.5 - Full working installer with all plugins and settings included for seamless... |
-| [AquaTradesmanAbide/genesis-miner](https://github.com/AquaTradesmanAbide/genesis-miner) | 488 | — | Genesis Miner 2026: Full working installer with all features unlocked, ready to run on your desktop. |
-| [stalkerswifthub/discord-quest-completer](https://github.com/stalkerswifthub/discord-quest-completer) | 469 | — | Discord Quest Completer 2026: Complete standalone setup, ready to run with all features activated. |
+| [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | 4,266 | TypeScript | 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 |
+| [govijr/terminal-mac](https://github.com/govijr/terminal-mac) | 2,498 | Swift | Entire MacOS running in your terminal. |
+| [devvmhq/devvm](https://github.com/devvmhq/devvm) | 463 | Go | One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a c... |
+| [Ventiladormideap/avid-media-composer-suite](https://github.com/Ventiladormideap/avid-media-composer-suite) | 445 | HTML | Avid Media Composer 2026: Complete Standalone Editing Workflow Setup |
+| [App-MonicaWEB/auslogics-audio-studio-desktop](https://github.com/App-MonicaWEB/auslogics-audio-studio-desktop) | 444 | HTML | Auslogics Audio Studio 2026 Desktop Edition: Pre-Activated Standalone Setup |
+| [charlie1425/portfolio-rebalancer](https://github.com/charlie1425/portfolio-rebalancer) | 444 | HTML | Cross-platform desktop portfolio rebalancing tool with pre-configured setup and automated allocation |
+| [Forgavin/ultra-iso-desktop-setup](https://github.com/Forgavin/ultra-iso-desktop-setup) | 444 | HTML | Ultra Iso 2026 desktop application with complete standalone setup and all features pre-configured fo |
+| [anas7757/android-unlocker-desktop](https://github.com/anas7757/android-unlocker-desktop) | 444 | HTML | AndroidUnlocker 2026: Professional Desktop Utility Installer for Android Devices |
 
 ## ⚙️ DevOps & Infrastructure
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [SalmeronDevZone/azure-lab](https://github.com/SalmeronDevZone/azure-lab) | 71 | TypeScript | Simulador de Azure para aprender DevOps sin cuenta ni costes: portal, Cloud Shell, Azure DevOps y... |
-| [fatihfurkan46/SignalWeave](https://github.com/fatihfurkan46/SignalWeave) | 58 | Python | Signal weaving toolkit - combine noisy service metrics into stable, explainable health signals |
-| [StormBeyondThunder/Microsoft-rpocket-PowerPoint-2026](https://github.com/StormBeyondThunder/Microsoft-rpocket-PowerPoint-2026) | 25 | HTML | Standardize your Microsoft PowerPoint 2026 setup and project workflow on Windows with these desig... |
-| [fatihfurkan46/AegisTrace](https://github.com/fatihfurkan46/AegisTrace) | 9 | Go | Deterministic request tracing - follow one request across services and prove where time went |
-| [vunguyenvu35/vutty](https://github.com/vunguyenvu35/vutty) | 6 | TypeScript | Open-source SSH client that keeps your data on your machine — encrypted vault, Git/cloud-folder s... |
-| [bera-software/agent-squad-hq](https://github.com/bera-software/agent-squad-hq) | 5 | Python | Open-source AI dev squad for GitHub: agents plan, build and review behind your own gates |
-| [nethercoded/heron](https://github.com/nethercoded/heron) | 5 | Go | Self-hosted status page and uptime monitor. One small Go binary, SQLite, automatic HTTPS and a we... |
-| [SIPC/Nagi](https://github.com/SIPC/Nagi) | 5 | Go | A simple, good-looking, self-hosted Docker panel. Manage containers across servers with a cross-n... |
+| [Darktotemport/Microsoft-rpocket-PowerPoint-2026](https://github.com/Darktotemport/Microsoft-rpocket-PowerPoint-2026) | 59 | — | Standardize your Microsoft PowerPoint 2026 setup and project workflow on Windows with these desig... |
+| [brunnojob/cifuse](https://github.com/brunnojob/cifuse) | 50 | JavaScript | Turn noisy CI logs into grouped failures, exact evidence and investigation steps. Offline CLI, re... |
+| [ryph-hq/ryph](https://github.com/ryph-hq/ryph) | 17 | TypeScript | 🤖 Self-hosted coding agents for your team: on call for your incidents, in your chat, on your forge. |
+| [jaiswaladi246/DevOps-Cloud-Interview-Preparation-by-DevOps-Shack](https://github.com/jaiswaladi246/DevOps-Cloud-Interview-Preparation-by-DevOps-Shack) | 12 | — | 13,200 DevOps & Cloud interview Q&As + 20 hands-on labs + 500 assignments. Linux, Docker, K8s, CI... |
+| [Nandkishorrr/unit7](https://github.com/Nandkishorrr/unit7) | 12 | TypeScript | The backend developer your AI coding agent never had. Self-hosted control room for servers, Cooli... |
+| [roncoo-2/roqy-audit](https://github.com/roncoo-2/roqy-audit) | 12 | Python | A coding-agent skill for read-only infrastructure audits with independently verified, machine-rea... |
+| [Zintrivious/ripplemap](https://github.com/Zintrivious/ripplemap) | 9 | TypeScript | See which repos are affected when you change one. Cross-repo dependency map from Dockerfiles, Ter... |
+| [ArthuR1CP/planguard](https://github.com/ArthuR1CP/planguard) | 6 | Python | Catch destructive infrastructure changes before they merge: Terraform plans and Kubernetes/Helm m... |
 
 <!-- TRENDING:END -->
 
