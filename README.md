@@ -18,87 +18,87 @@ Categories tracked:
 Want a category added or removed? Edit `categories` in [scripts/update_trending.go](scripts/update_trending.go).
 
 <!-- TRENDING:START -->
-_Last updated: **2026-11-16** (UTC) · repos created in the last 7 days_
+_Last updated: **2026-11-23** (UTC) · repos created in the last 7 days_
 
 ## 🔥 New This Week (overall)
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | 3,998 | TypeScript | Chat Demo |
-| [apex-compute/ANR](https://github.com/apex-compute/ANR) | 2,431 | C++ | Apex Neural Rendering (ANR) by Apex Compute |
-| [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN) | 2,193 | Swift | iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语 · 防白苹果安全加固版） / Bootloop-safe iOS / iPadOS System Conf... |
-| [hitkeeen/blender-ai-mcp-addon](https://github.com/hitkeeen/blender-ai-mcp-addon) | 2,120 | — | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works w... |
-| [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | 1,823 | TypeScript | Private AI meeting notes that stay on your computer. A free, open-source alternative to Granola f... |
-| [HybridRobotics/supermimic](https://github.com/HybridRobotics/supermimic) | 1,652 | Python | Humanoid whole-body motion tracking with one differentiable world model. |
-| [Noniv/abyssal-garden](https://github.com/Noniv/abyssal-garden) | 1,596 | JavaScript | A dreamy underwater world you can swim through in your browser: swaying kelp forests, sunbeams, a... |
-| [duwqijlk/muse-protocol](https://github.com/duwqijlk/muse-protocol) | 1,417 | Python | muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现） |
-| [Eynnzerr/TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | 1,288 | Kotlin | 基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块 |
-| [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | 1,107 | TypeScript | 白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 |
+| [ItsNotRexed/Leonida](https://github.com/ItsNotRexed/Leonida) | 30,434 | Python | Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6 |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 3,051 | Rust | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the... |
+| [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) | 2,765 | — | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works w... |
+| [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | 2,296 | Python | Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio... |
+| [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 1,777 | Objective-C++ | XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) |
+| [omonkeyz/xbox-emulator](https://github.com/omonkeyz/xbox-emulator) | 1,622 | Rust | Progress notes for running Xbox Series X/S builds on PC (TomBox + rage9) |
+| [R0Y00/Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) | 1,479 | Python | Static recompilation research for Xbox Series X/S software on x64 Windows, with source-built CPU ... |
+| [Lemxy/WinRust](https://github.com/Lemxy/WinRust) | 1,355 | Rust | Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner... |
+| [os6/nospeaker](https://github.com/os6/nospeaker) | 1,324 | Swift | make your macbook's trackpad talk using its haptic motor |
+| [ivall/xcl](https://github.com/ivall/xcl) | 871 | Rust | Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the c... |
 
 ## 🤖 AI Agents & LLM Tools
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [hitkeeen/blender-ai-mcp-addon](https://github.com/hitkeeen/blender-ai-mcp-addon) | 2,120 | — | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works w... |
-| [berkantay/gpucanvas](https://github.com/berkantay/gpucanvas) | 508 | TypeScript | Put thousands of live DOM nodes on an infinite canvas: the GPU draws them, an editor selects, mov... |
-| [topapothecarycanal/ai--manus2.0](https://github.com/topapothecarycanal/ai--manus2.0) | 380 | — | AI Manus is a general-purpose AI Agent system that supports running various tools and operations ... |
-| [toppatronweave/ai--manus2.0](https://github.com/toppatronweave/ai--manus2.0) | 378 | — | AI Manus is a general-purpose AI Agent system that supports running various tools and operations ... |
-| [topconstableinlet67/ai--manus2.0](https://github.com/topconstableinlet67/ai--manus2.0) | 377 | — | AI Manus is a general-purpose AI Agent system that supports running various tools and operations ... |
-| [op7418/guizang-game-skill](https://github.com/op7418/guizang-game-skill) | 376 | JavaScript | 歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that buil... |
-| [violetkomodolimit/ai--manus2.0](https://github.com/violetkomodolimit/ai--manus2.0) | 374 | — | AI Manus is a general-purpose AI Agent system that supports running various tools and operations ... |
-| [trackersnailgrip/ai--manus2.0](https://github.com/trackersnailgrip/ai--manus2.0) | 372 | — | AI Manus is a general-purpose AI Agent system that supports running various tools and operations ... |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 3,051 | Rust | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the... |
+| [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) | 2,765 | — | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works w... |
+| [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | 553 | Python | Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberS... |
+| [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) | 495 | TypeScript | Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, b... |
+| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 447 | Rust | Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL inject... |
+| [JimLiu/open-artifact](https://github.com/JimLiu/open-artifact) | 432 | TypeScript | Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, a... |
+| [hovocope135-tech/DSH-projects](https://github.com/hovocope135-tech/DSH-projects) | 406 | JavaScript | 探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an o... |
+| [praseesh369/youtube-ai-video-editing-system](https://github.com/praseesh369/youtube-ai-video-editing-system) | 338 | HTML | Storyboard, capture, and animate: an AI editing workflow for YouTube |
 
 ## 🛡️ Security, Hacking & Pentesting
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [nestho/impacket-rs](https://github.com/nestho/impacket-rs) | 95 | Rust | High-performance, memory-safe pure-Rust redesign of Impacket protocols and Active Directory tools... |
-| [routerhubSI/deepseek-uncensored](https://github.com/routerhubSI/deepseek-uncensored) | 72 | Python | Every uncensored and abliterated DeepSeek build — V4.1 Flash 1017 Abliterated (the pinned, reprod... |
-| [Aabyss-Team/Threat-Broadcast-Plus](https://github.com/Aabyss-Team/Threat-Broadcast-Plus) | 58 | Python | 网络安全威胁情报播报-Plus升级版 |
-| [Igniaemage/UmbrellaSpoofer-resocket](https://github.com/Igniaemage/UmbrellaSpoofer-resocket) | 50 | — | Umbrella Spoofer v2.0.4 scans hwid reset beside hwid checker. hwid ban tally, smbios board, volum... |
-| [brunnojob/revscope](https://github.com/brunnojob/revscope) | 42 | JavaScript | A searchable, community-curated field guide to reverse engineering tools, workflows, and authoriz... |
-| [NPCmillionaire/unredact.tools](https://github.com/NPCmillionaire/unredact.tools) | 33 | Python | See what your files leak (GPS, serials, authors, failed redactions, deleted text, watermarks), th... |
-| [krishkhinchi/leaked-key-playbooks](https://github.com/krishkhinchi/leaked-key-playbooks) | 25 | TypeScript | Provides instructions for responding when API keys, passwords, or secret tokens accidentally beco... |
-| [lunalully/redvault](https://github.com/lunalully/redvault) | 24 | Python | Laboratório local de segurança ofensiva em pt-BR: 97 alvos, 8 máquinas completas, 1.303 documento... |
+| [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | 553 | Python | Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberS... |
+| [SackOfHacks/ICS-PCAP-Challenges](https://github.com/SackOfHacks/ICS-PCAP-Challenges) | 71 | JavaScript | 261 guided ICS/OT/SCADA network-forensics challenges over 51 credited public PCAP datasets, with ... |
+| [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) | 69 | PowerShell | ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀... |
+| [tracebit-com/turingpot](https://github.com/tracebit-com/turingpot) | 48 | JavaScript | An open-source AI agent honeypot proof of concept for investigating ARTEX and other autonomous of... |
+| [kaso-shit/claude-purge](https://github.com/kaso-shit/claude-purge) | 12 | JavaScript | claude purge · 作者 奕梨 · Claude Desktop 破甲补丁引擎（16 类清单版）。禁止商用，仅供个人学习研究。 |
+| [krmbzds/phrack-tui](https://github.com/krmbzds/phrack-tui) | 10 | Rust | 📟 Terminal reader for Phrack |
+| [SpiralRise/binary-audit-pipeline](https://github.com/SpiralRise/binary-audit-pipeline) | 10 | Python | Static audit pipeline for stripped binaries: capa + cwe_checker + Ghidra + Semgrep + Joern -> pri... |
+| [brunnojob/devthreat-guard](https://github.com/brunnojob/devthreat-guard) | 10 | JavaScript | Local-first security checks for developers: explainable findings, SARIF CI gates, secure coding l... |
 
 ## 🐹 Go Projects
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [ValidatorStack/solana-vigil](https://github.com/ValidatorStack/solana-vigil) | 230 | Go | Solana validator health in 60 seconds: score, leader duties, rewards, disk forecast, Prometheus. ... |
-| [sinhong2011/mypack](https://github.com/sinhong2011/mypack) | 64 | Go | Turn websites into standalone desktop apps. Build, install, update, and manage your web apps — al... |
-| [ATLURI0001/target-reconciliation-service](https://github.com/ATLURI0001/target-reconciliation-service) | 52 | Go | Kubernetes-native reliability control plane orchestrating policy-driven reconciliation, automated... |
-| [hainuoli/mino](https://github.com/hainuoli/mino) | 50 | Go | A progressive Go toolkit. Small packages, familiar APIs. |
-| [Shougo/ng](https://github.com/Shougo/ng) | 36 | Go | New minimal Neovim GUI client written in Go |
-| [zjshen14/agy-hq](https://github.com/zjshen14/agy-hq) | 22 | Go | Lightweight, proactive Personal Agent OS for Google Antigravity |
-| [akfaiz/carryover](https://github.com/akfaiz/carryover) | 19 | Go | Game launcher that syncs your saves across PCs and Steam Deck using your own cloud storage. Go + ... |
-| [oneo-me/nsgo-hando](https://github.com/oneo-me/nsgo-hando) | 19 | Go | A native file sharing app built with NSGo that sends files, folders and messages to nearby device... |
+| [vulnix0x4/a-better-antivirus](https://github.com/vulnix0x4/a-better-antivirus) | 164 | Go | Catches infostealers in the act on Windows: plants fake passwords, wallets and app data that only... |
+| [yldm-ai/mirra](https://github.com/yldm-ai/mirra) | 105 | Go | Mirra (镜衣): put a face, an outfit and a pose from reference galleries together with an image mode... |
+| [jespino/gopgext](https://github.com/jespino/gopgext) | 57 | Go | Build PostgreSQL extensions from Go code with TinyGo |
+| [openfir/openfir](https://github.com/openfir/openfir) | 55 | Go | OpenFIR (Open Fast Interleaved Reliable) — High-performance multi-path UDP file & directory trans... |
+| [zerodayokay/Mk-Lang](https://github.com/zerodayokay/Mk-Lang) | 36 | Go | A small, memory-safe systems language: ownership and borrowing without lifetime annotations; expl... |
+| [Ri4dH/failtrace](https://github.com/Ri4dH/failtrace) | 34 | Go | Stop guessing why CI failed. Reproduce it locally. |
+| [TheVicky1/GitVerse](https://github.com/TheVicky1/GitVerse) | 19 | Go | The GitHub Achievement Tracker - Know every badge, understand every tier, and track your progress... |
+| [FusionProxies/proxy-health-monitor](https://github.com/FusionProxies/proxy-health-monitor) | 18 | Go | Open-source proxy health monitor with HTTP, HTTPS and SOCKS5 uptime tracking, latency metrics, al... |
 
 ## 🛠️ Developer Tools & CLI
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [YellowLaborerMarket/Gemini-Config-Checker-](https://github.com/YellowLaborerMarket/Gemini-Config-Checker-) | 474 | Makefile | Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in... |
-| [WestLocksmithSpout/Gemini-Config-Checker-](https://github.com/WestLocksmithSpout/Gemini-Config-Checker-) | 473 | Go | Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in... |
-| [WingDataVacuum/Gemini-Config-Checker-](https://github.com/WingDataVacuum/Gemini-Config-Checker-) | 473 | Makefile | Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in... |
-| [WyrmClimberManacle/Gemini-Config-Checker-](https://github.com/WyrmClimberManacle/Gemini-Config-Checker-) | 473 | Makefile | Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in... |
-| [Watchlespeed/Gemini-Config-Checker-](https://github.com/Watchlespeed/Gemini-Config-Checker-) | 473 | Makefile | Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in... |
-| [Violetnyudress/Gemini-Config-Checker-](https://github.com/Violetnyudress/Gemini-Config-Checker-) | 473 | Go | Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in... |
-| [WindowStaffGate11/Gemini-Config-Checker-](https://github.com/WindowStaffGate11/Gemini-Config-Checker-) | 473 | Makefile | Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in... |
-| [VortexHostFeel/Gemini-Config-Checker-](https://github.com/VortexHostFeel/Gemini-Config-Checker-) | 473 | Makefile | Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in... |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 3,051 | Rust | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the... |
+| [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 771 | TypeScript | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34... |
+| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 447 | Rust | Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL inject... |
+| [icitycode/capcut-for-windows](https://github.com/icitycode/capcut-for-windows) | 357 | HTML | CapCut for Windows: Visual Video Editing and Screen Recording Workflow |
+| [dillithdillith4-cell/autodesk-cfd](https://github.com/dillithdillith4-cell/autodesk-cfd) | 340 | HTML | Autodesk CFD Desktop Setup: Full Computational Fluid Dynamics Toolkit |
+| [Adabi0304/studioonepro7-release](https://github.com/Adabi0304/studioonepro7-release) | 340 | HTML | Studioonepro7 Release: Complete Desktop Suite with All Features Included |
+| [Dhruv2710-hub/cellebrite-ufed](https://github.com/Dhruv2710-hub/cellebrite-ufed) | 340 | HTML | Cellebrite UFED: Complete Forensic Suite with Full Toolset, Ready to Run |
+| [juniordroid/better-discord-client](https://github.com/juniordroid/better-discord-client) | 340 | HTML | Better Discord Client: Remastered Desktop Experience for Modders |
 
 ## ⚙️ DevOps & Infrastructure
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [ValidatorStack/solana-vigil](https://github.com/ValidatorStack/solana-vigil) | 230 | Go | Solana validator health in 60 seconds: score, leader duties, rewards, disk forecast, Prometheus. ... |
-| [spacesky-cell/TwinFix](https://github.com/spacesky-cell/TwinFix) | 126 | Python | TwinFix — AI agent that diagnoses, reproduces and fixes bugs in a disposable twin environment. 在一... |
-| [grottosanninvoyage/k8s-homelab-sailor](https://github.com/grottosanninvoyage/k8s-homelab-sailor) | 99 | — | Homelab k8s sailor log — ingress, storage classes and upgrades. |
-| [Brinkoversteeple/docker-compose-stash](https://github.com/Brinkoversteeple/docker-compose-stash) | 98 | — | Curated docker-compose stash for self-hosted services. |
-| [ConvergeNode/k8s-homelab-sailor](https://github.com/ConvergeNode/k8s-homelab-sailor) | 98 | — | Homelab k8s sailor log — ingress, storage classes and upgrades. |
-| [martian56/tessery](https://github.com/martian56/tessery) | 49 | TypeScript | Self-hosted platform to design software systems visually, generate their code and deploy them fro... |
-| [DasCondor/kubefactory](https://github.com/DasCondor/kubefactory) | 41 | GDScript | A first-person factory game that views and manages your Kubernetes clusters and Docker containers |
-| [ByPlasmaSky/Microsoft-rpocket-PowerPoint-2026](https://github.com/ByPlasmaSky/Microsoft-rpocket-PowerPoint-2026) | 21 | HTML | Standardize your Microsoft PowerPoint 2026 setup and project workflow on Windows with these desig... |
+| [techiescamp/black-friday-deals](https://github.com/techiescamp/black-friday-deals) | 10 | Python | Black Friday & Cyber Monday 2026 Deals Tracker for DevOps engineers by DevOpsCube. Coupon codes f... |
+| [theshewaspretty/rei](https://github.com/theshewaspretty/rei) | 5 | Go | REI (Reverse Engineering Infra): open-source agents reverse-engineer live TCP flows into an auto-... |
+| [nick-the-dev/gh-sheriff](https://github.com/nick-the-dev/gh-sheriff) | 5 | Python | Sheriff: GitHub-enforced review, merge and work-state rules for AI-agent teams. One command: gh s... |
+| [KaiqueCh/remora](https://github.com/KaiqueCh/remora) | 4 | JavaScript | Gerenciador desktop de serviços Windows e projetos Docker Compose em servidores remotos via SSH —... |
+| [uledwin/nettools](https://github.com/uledwin/nettools) | 4 | Dockerfile | Zero-CVE Wolfi Linux network troubleshooting, Kubernetes debugging & OCI container utility image ... |
+| [saeedkhoury/pro-build](https://github.com/saeedkhoury/pro-build) | 3 | Python | Your AI software company for Claude Code: ten departments from idea validation to deploys, paymen... |
+| [Fatollahsalimi13/MigrationSentinel](https://github.com/Fatollahsalimi13/MigrationSentinel) | 3 | C# | Zero-downtime database migration guard for .NET, EF Core, SQL Server & PostgreSQL — AST static an... |
+| [orchesterra/cloud-drift-report](https://github.com/orchesterra/cloud-drift-report) | 3 | Python | Open-source Terraform drift detection and driftctl alternative: read-only Terraform/OpenTofu and ... |
 
 <!-- TRENDING:END -->
 
