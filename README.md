@@ -18,87 +18,87 @@ Categories tracked:
 Want a category added or removed? Edit `categories` in [scripts/update_trending.go](scripts/update_trending.go).
 
 <!-- TRENDING:START -->
-_Last updated: **2026-11-23** (UTC) · repos created in the last 7 days_
+_Last updated: **2026-11-30** (UTC) · repos created in the last 7 days_
 
 ## 🔥 New This Week (overall)
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [ItsNotRexed/Leonida](https://github.com/ItsNotRexed/Leonida) | 30,434 | Python | Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6 |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 3,051 | Rust | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the... |
-| [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) | 2,765 | — | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works w... |
-| [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | 2,296 | Python | Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio... |
-| [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 1,777 | Objective-C++ | XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) |
-| [omonkeyz/xbox-emulator](https://github.com/omonkeyz/xbox-emulator) | 1,622 | Rust | Progress notes for running Xbox Series X/S builds on PC (TomBox + rage9) |
-| [R0Y00/Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) | 1,479 | Python | Static recompilation research for Xbox Series X/S software on x64 Windows, with source-built CPU ... |
-| [Lemxy/WinRust](https://github.com/Lemxy/WinRust) | 1,355 | Rust | Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner... |
-| [os6/nospeaker](https://github.com/os6/nospeaker) | 1,324 | Swift | make your macbook's trackpad talk using its haptic motor |
-| [ivall/xcl](https://github.com/ivall/xcl) | 871 | Rust | Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the c... |
+| [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 10,788 | Rust | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with ... |
+| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 4,159 | Assembly | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer w... |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 4,091 | TypeScript | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (... |
+| [Reukix/Reloc](https://github.com/Reukix/Reloc) | 4,000 | Swift | iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) |
+| [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | 3,399 | Rust | Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC.... |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 3,256 | Python | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion request... |
+| [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | 2,070 | C# | Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 app... |
+| [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | 2,043 | Python | Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages... |
+| [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | 1,952 | Haskell | Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, ... |
+| [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | 1,937 | C++ | Fast, free Windows image viewer with photo browsing, editing, folder management, and optional vid... |
 
 ## 🤖 AI Agents & LLM Tools
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 3,051 | Rust | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the... |
-| [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) | 2,765 | — | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works w... |
-| [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | 553 | Python | Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberS... |
-| [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) | 495 | TypeScript | Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, b... |
-| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 447 | Rust | Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL inject... |
-| [JimLiu/open-artifact](https://github.com/JimLiu/open-artifact) | 432 | TypeScript | Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, a... |
-| [hovocope135-tech/DSH-projects](https://github.com/hovocope135-tech/DSH-projects) | 406 | JavaScript | 探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an o... |
-| [praseesh369/youtube-ai-video-editing-system](https://github.com/praseesh369/youtube-ai-video-editing-system) | 338 | HTML | Storyboard, capture, and animate: an AI editing workflow for YouTube |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 4,091 | TypeScript | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (... |
+| [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | 354 | Python | Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as pol... |
+| [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) | 329 | TypeScript | Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o no... |
+| [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) | 227 | Go | Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP t... |
+| [thebodytheory01-commits/final-round-ai-desktop](https://github.com/thebodytheory01-commits/final-round-ai-desktop) | 212 | HTML | Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions |
+| [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) | 211 | Rust | Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rule... |
+| [Birubhai1964/interview-copilot](https://github.com/Birubhai1964/interview-copilot) | 211 | HTML | Interview Copilot: EdTech Platform Connecting Learning to Your Dream Career |
+| [khushitheonexai-cloud/events-tracker](https://github.com/khushitheonexai-cloud/events-tracker) | 209 | HTML | Events Tracker: Team calendar for events, talks and forums |
 
 ## 🛡️ Security, Hacking & Pentesting
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | 553 | Python | Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberS... |
-| [SackOfHacks/ICS-PCAP-Challenges](https://github.com/SackOfHacks/ICS-PCAP-Challenges) | 71 | JavaScript | 261 guided ICS/OT/SCADA network-forensics challenges over 51 credited public PCAP datasets, with ... |
-| [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) | 69 | PowerShell | ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀... |
-| [tracebit-com/turingpot](https://github.com/tracebit-com/turingpot) | 48 | JavaScript | An open-source AI agent honeypot proof of concept for investigating ARTEX and other autonomous of... |
-| [kaso-shit/claude-purge](https://github.com/kaso-shit/claude-purge) | 12 | JavaScript | claude purge · 作者 奕梨 · Claude Desktop 破甲补丁引擎（16 类清单版）。禁止商用，仅供个人学习研究。 |
-| [krmbzds/phrack-tui](https://github.com/krmbzds/phrack-tui) | 10 | Rust | 📟 Terminal reader for Phrack |
-| [SpiralRise/binary-audit-pipeline](https://github.com/SpiralRise/binary-audit-pipeline) | 10 | Python | Static audit pipeline for stripped binaries: capa + cwe_checker + Ghidra + Semgrep + Joern -> pri... |
-| [brunnojob/devthreat-guard](https://github.com/brunnojob/devthreat-guard) | 10 | JavaScript | Local-first security checks for developers: explainable findings, SARIF CI gates, secure coding l... |
+| [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | 506 | Python | Checks LLM model files for hidden malware and poisoned chat templates without running them, and b... |
+| [kolline17-cell/noid-privacy-hardening-tool](https://github.com/kolline17-cell/noid-privacy-hardening-tool) | 213 | HTML | Hardening Tool: Windows 11 Security Configuration and Hardening Modules |
+| [testcompupa-sketch/avast-premium-security-fadalan](https://github.com/testcompupa-sketch/avast-premium-security-fadalan) | 177 | HTML | Deploy Avast Premium Security Fadalan, then document configuration and runtime status. |
+| [whiteadam6827/acronis-cyber-protect-2026](https://github.com/whiteadam6827/acronis-cyber-protect-2026) | 159 | Rust | Acronis Cyber Protect 2026 for Windows 10/11. Backs up files, disks and whole systems, runs sched... |
+| [UseKuriko/kuriko](https://github.com/UseKuriko/kuriko) | 50 | TypeScript | Say yes to non-technical employees building useful internal tools with AI. Set it up once, and ma... |
+| [inwpu/shadownet-benchmark](https://github.com/inwpu/shadownet-benchmark) | 40 | Python | An agentic penetration-testing benchmark: a 96-container enterprise shadow network with 103 dynam... |
+| [capture0x/redwitness](https://github.com/capture0x/redwitness) | 33 | Python | AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP t... |
+| [heindall92/megalodon](https://github.com/heindall92/megalodon) | 32 | JavaScript | Laboratorio de Wireshark sin conexión: capturas sintéticas de un pentest, filtros validados al in... |
 
 ## 🐹 Go Projects
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [vulnix0x4/a-better-antivirus](https://github.com/vulnix0x4/a-better-antivirus) | 164 | Go | Catches infostealers in the act on Windows: plants fake passwords, wallets and app data that only... |
-| [yldm-ai/mirra](https://github.com/yldm-ai/mirra) | 105 | Go | Mirra (镜衣): put a face, an outfit and a pose from reference galleries together with an image mode... |
-| [jespino/gopgext](https://github.com/jespino/gopgext) | 57 | Go | Build PostgreSQL extensions from Go code with TinyGo |
-| [openfir/openfir](https://github.com/openfir/openfir) | 55 | Go | OpenFIR (Open Fast Interleaved Reliable) — High-performance multi-path UDP file & directory trans... |
-| [zerodayokay/Mk-Lang](https://github.com/zerodayokay/Mk-Lang) | 36 | Go | A small, memory-safe systems language: ownership and borrowing without lifetime annotations; expl... |
-| [Ri4dH/failtrace](https://github.com/Ri4dH/failtrace) | 34 | Go | Stop guessing why CI failed. Reproduce it locally. |
-| [TheVicky1/GitVerse](https://github.com/TheVicky1/GitVerse) | 19 | Go | The GitHub Achievement Tracker - Know every badge, understand every tier, and track your progress... |
-| [FusionProxies/proxy-health-monitor](https://github.com/FusionProxies/proxy-health-monitor) | 18 | Go | Open-source proxy health monitor with HTTP, HTTPS and SOCKS5 uptime tracking, latency metrics, al... |
+| [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | 1,012 | Go | Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机 |
+| [dwisiswant0/git-coworktree](https://github.com/dwisiswant0/git-coworktree) | 86 | Go | git worktree, but copy-on-write on APFS, btrfs and XFS. |
+| [LJMStark/Colab-Tools](https://github.com/LJMStark/Colab-Tools) | 38 | Go | One-click H3 video model deploy, polite GPU queueing, and auto-shutdown credit saver for Google C... |
+| [Bestbow35/rackward](https://github.com/Bestbow35/rackward) | 36 | Go | Self-hosted homelab discovery: a live network map down to the switch port, racks, change tracking... |
+| [MichelleMenkiti/Gust](https://github.com/MichelleMenkiti/Gust) | 34 | Go | Rust-style Option, Result and iterator types for Go: zero-dependency wrappers with map/and_then/u... |
+| [NeuralTrust/TrustGate](https://github.com/NeuralTrust/TrustGate) | 30 | Go | Open-source AI gateway for LLM and agent traffic — multi-provider routing, guardrails, semantic c... |
+| [miantiao-me/GoSonic](https://github.com/miantiao-me/GoSonic) | 26 | Go | A self-hosted Subsonic / OpenSubsonic server powered by MyGo Music plugins |
+| [kimineechan/LazaScope](https://github.com/kimineechan/LazaScope) | 23 | Go | Portable Windows utility that shows what a PC is doing (start-up items, running programs, connect... |
 
 ## 🛠️ Developer Tools & CLI
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 3,051 | Rust | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the... |
-| [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 771 | TypeScript | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34... |
-| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 447 | Rust | Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL inject... |
-| [icitycode/capcut-for-windows](https://github.com/icitycode/capcut-for-windows) | 357 | HTML | CapCut for Windows: Visual Video Editing and Screen Recording Workflow |
-| [dillithdillith4-cell/autodesk-cfd](https://github.com/dillithdillith4-cell/autodesk-cfd) | 340 | HTML | Autodesk CFD Desktop Setup: Full Computational Fluid Dynamics Toolkit |
-| [Adabi0304/studioonepro7-release](https://github.com/Adabi0304/studioonepro7-release) | 340 | HTML | Studioonepro7 Release: Complete Desktop Suite with All Features Included |
-| [Dhruv2710-hub/cellebrite-ufed](https://github.com/Dhruv2710-hub/cellebrite-ufed) | 340 | HTML | Cellebrite UFED: Complete Forensic Suite with Full Toolset, Ready to Run |
-| [juniordroid/better-discord-client](https://github.com/juniordroid/better-discord-client) | 340 | HTML | Better Discord Client: Remastered Desktop Experience for Modders |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 3,256 | Python | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion request... |
+| [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | 1,776 | C# | Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, G... |
+| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | 1,230 | Rust | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool ... |
+| [Wispbyte8777/unreal-engine-lua-modding-toolkit](https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit) | 672 | C++ | Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugg... |
+| [Ivory-73/cyberpunk-2077-modding-framework](https://github.com/Ivory-73/cyberpunk-2077-modding-framework) | 667 | C++ | Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tool... |
+| [ghost075364/luau-windows-runtime](https://github.com/ghost075364/luau-windows-runtime) | 654 | Rust | Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and network... |
+| [rust504/pc-game-save-backup-manager](https://github.com/rust504/pc-game-save-backup-manager) | 650 | Rust | Free Windows game save backup and restore tool for Steam, Epic, GOG, PC games, and Steam Deck. |
+| [Luna44493/dwarf-fortress-tools](https://github.com/Luna44493/dwarf-fortress-tools) | 643 | C++ | Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins,... |
 
 ## ⚙️ DevOps & Infrastructure
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [techiescamp/black-friday-deals](https://github.com/techiescamp/black-friday-deals) | 10 | Python | Black Friday & Cyber Monday 2026 Deals Tracker for DevOps engineers by DevOpsCube. Coupon codes f... |
-| [theshewaspretty/rei](https://github.com/theshewaspretty/rei) | 5 | Go | REI (Reverse Engineering Infra): open-source agents reverse-engineer live TCP flows into an auto-... |
-| [nick-the-dev/gh-sheriff](https://github.com/nick-the-dev/gh-sheriff) | 5 | Python | Sheriff: GitHub-enforced review, merge and work-state rules for AI-agent teams. One command: gh s... |
-| [KaiqueCh/remora](https://github.com/KaiqueCh/remora) | 4 | JavaScript | Gerenciador desktop de serviços Windows e projetos Docker Compose em servidores remotos via SSH —... |
-| [uledwin/nettools](https://github.com/uledwin/nettools) | 4 | Dockerfile | Zero-CVE Wolfi Linux network troubleshooting, Kubernetes debugging & OCI container utility image ... |
-| [saeedkhoury/pro-build](https://github.com/saeedkhoury/pro-build) | 3 | Python | Your AI software company for Claude Code: ten departments from idea validation to deploys, paymen... |
-| [Fatollahsalimi13/MigrationSentinel](https://github.com/Fatollahsalimi13/MigrationSentinel) | 3 | C# | Zero-downtime database migration guard for .NET, EF Core, SQL Server & PostgreSQL — AST static an... |
-| [orchesterra/cloud-drift-report](https://github.com/orchesterra/cloud-drift-report) | 3 | Python | Open-source Terraform drift detection and driftctl alternative: read-only Terraform/OpenTofu and ... |
+| [floprey2/microsoft-powerpoint-guide](https://github.com/floprey2/microsoft-powerpoint-guide) | 209 | HTML | Microsoft PowerPoint Guide: Design, Organization, and Export Standards for Windows Projects |
+| [Black-Ghost-Corp/Gaia-harden](https://github.com/Black-Ghost-Corp/Gaia-harden) | 38 | Shell | Harden a fresh Ubuntu/Debian server with one command: admin with SSH keys, locked-down SSH, ufw, ... |
+| [miladinovst/mindlayer](https://github.com/miladinovst/mindlayer) | 7 | Python | Know what breaks before you ship. Engineering intelligence for AI coding agents - 12 portable Age... |
+| [rockyru/nostd](https://github.com/rockyru/nostd) | 5 | Rust | Local-first, open-source engineering workspace: code editor, multi-provider AI coding agents, Git... |
+| [majiajue/redis-tui](https://github.com/majiajue/redis-tui) | 4 | PowerShell | Read-only-first Redis Cluster TUI for Bash and native Windows PowerShell. Browse keys, rank memor... |
+| [anshul-dying/books](https://github.com/anshul-dying/books) | 4 | HTML | A curated library of technical and non-fiction books |
+| [klotho-k8s/klotho](https://github.com/klotho-k8s/klotho) | 3 | Go | klotho spins the first thread of a Kubernetes cluster: a clusterctl-free bootstrapper for self-ma... |
+| [vxxqv/gh-artifact-doctor](https://github.com/vxxqv/gh-artifact-doctor) | 3 | Go | Diagnose missing, expired, and duplicate GitHub Actions artifacts from a workflow run. |
 
 <!-- TRENDING:END -->
 
