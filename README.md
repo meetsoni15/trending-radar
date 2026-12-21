@@ -18,87 +18,87 @@ Categories tracked:
 Want a category added or removed? Edit `categories` in [scripts/update_trending.go](scripts/update_trending.go).
 
 <!-- TRENDING:START -->
-_Last updated: **2026-12-15** (UTC) · repos created in the last 7 days_
+_Last updated: **2026-12-21** (UTC) · repos created in the last 7 days_
 
 ## 🔥 New This Week (overall)
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 13,267 | C++ | Open an app. You're in iOS. |
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 6,723 | Python | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ... |
-| [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | 3,905 | Python | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any t... |
-| [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | 3,343 | TypeScript | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
-| [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 2,881 | Python | Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free... |
-| [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 2,484 | Python | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A l... |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 1,909 | — | A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-... |
-| [anomalyco/tear](https://github.com/anomalyco/tear) | 1,844 | TypeScript | Deterministic simulation and model-based testing. Verify your code. |
-| [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 1,758 | C++ | Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to ... |
-| [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) | 1,642 | Jupyter Notebook | Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 38,174 | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS... |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | 28,873 | Rust |  |
+| [the-shop/mitnc](https://github.com/the-shop/mitnc) | 18,959 | — | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC |
+| [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 9,203 | C | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE ... |
+| [azakhary/humanoit](https://github.com/azakhary/humanoit) | 6,110 | JavaScript | Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment ... |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 4,888 | Rust | Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms captur... |
+| [Bndrwe/bob](https://github.com/Bndrwe/bob) | 2,758 | Python | 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies. |
+| [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | 2,508 | C++ | Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX... |
+| [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | 2,497 | JavaScript | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
+| [emberian/swarmholler](https://github.com/emberian/swarmholler) | 2,255 | Python | Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via Bi... |
 
 ## 🤖 AI Agents & LLM Tools
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | 1,348 | — | Open Factory Spec is an open, declarative specification for building software factories. |
-| [O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering) | 698 | Python | A practical guide to prompt engineering and agentic software development, from writing and evalua... |
-| [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) | 606 | Python | Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted softwar... |
-| [future-agi/omega](https://github.com/future-agi/omega) | 417 | TypeScript | Next-generation open-source framework for long-running, self-improving autonomous AI agents and a... |
-| [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) | 281 | Java | Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, ... |
-| [priyankavergadia/fde-cookbook](https://github.com/priyankavergadia/fde-cookbook) | 212 | Python | How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps ... |
-| [springwall/mini-game-video-skill](https://github.com/springwall/mini-game-video-skill) | 135 | — | 为小游戏制作实机宣传视频的 Skill，适用于 Claude Code、Codex、Muse、Google Antigravity。 |
-| [AgriciDaniel/prompting-master-brain](https://github.com/AgriciDaniel/prompting-master-brain) | 124 | Python | Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex. Source-cited playbooks, prompt ... |
+| [Bndrwe/bob](https://github.com/Bndrwe/bob) | 2,758 | Python | 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies. |
+| [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | 1,595 | TypeScript | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab ... |
+| [ndragun92/gamedev-craft](https://github.com/ndragun92/gamedev-craft) | 294 | Python | Practical game development skills and guidelines for AI coding agents. Lessons from building and ... |
+| [witnesstodark/broken-sky](https://github.com/witnesstodark/broken-sky) | 279 | C++ | World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play... |
+| [LarryWg/freedive](https://github.com/LarryWg/freedive) | 239 | Kotlin | An open-source Skydive alternative for Android. |
+| [Mars-CRM-Agent/OpenSkydive](https://github.com/Mars-CRM-Agent/OpenSkydive) | 235 | JavaScript | Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Indep... |
+| [yyexee/stocks-agent](https://github.com/yyexee/stocks-agent) | 199 | Python | stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replaye... |
+| [ShuaixinHuang/sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle) | 185 | Python | Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design pa... |
 
 ## 🛡️ Security, Hacking & Pentesting
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) | 606 | Python | Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted softwar... |
-| [syeddanishhashmi16-sudo/official-youtube-channels-list](https://github.com/syeddanishhashmi16-sudo/official-youtube-channels-list) | 109 | HTML | Scan categorized official YouTube channels and follow direct page links. |
-| [R3DRUN3/loop](https://github.com/R3DRUN3/loop) | 105 | Python | Kubernetes-Native Agentic Offensive Framework |
-| [DrHazemAli/well-architected](https://github.com/DrHazemAli/well-architected) | 103 | Python | Well Architected is a complete architectural framework for mission-critical software: principles,... |
-| [Hazrat-Ali9/Software-Security](https://github.com/Hazrat-Ali9/Software-Security) | 57 | — | 🚀 Software ✈ Security 🛩 Engineering 🛬 is 🚁 a 🛸 knowledge 🛼 hub 🏠 dedicated 🏭 to 🏬 understanding 🏫... |
-| [dkssudgo112/dynamic-immunity](https://github.com/dkssudgo112/dynamic-immunity) | 52 | Python | AI-assisted runtime defense for web services, AI agents, and enterprise systems. Learns from inci... |
-| [AlexHash847/bug-bounty-platform](https://github.com/AlexHash847/bug-bounty-platform) | 47 | Python | AI bug bounty automation: 9 agents, scope controller, model per agent. Recon, vulnerability resea... |
-| [ProbiusOfficial/pwnbox](https://github.com/ProbiusOfficial/pwnbox) | 44 | Go | 便携的PWN教学与做题环境 |
+| [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit) | 411 | Python | Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profi... |
+| [Semyon487/red-giant-universe-2026](https://github.com/Semyon487/red-giant-universe-2026) | 389 | Rust | Red Giant Universe 2026 collects Maxon's GPU-accelerated effects and transitions for Windows edit... |
+| [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard) | 98 | Rust | 轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust... |
+| [DiabeloDev/BypassFuzzer-Burp](https://github.com/DiabeloDev/BypassFuzzer-Burp) | 82 | Java | The Java Burp Extension version of my BypassFuzzer tool |
+| [midudev/brechas.es](https://github.com/midudev/brechas.es) | 80 | TypeScript | Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, f... |
+| [DsokeyyV/web-vuln-skills](https://github.com/DsokeyyV/web-vuln-skills) | 78 | Shell | Complete web exploitation reference: 21 vulnerability classes, exploit chains, WAF/filter bypass,... |
+| [NitpickCode/Nitpick](https://github.com/NitpickCode/Nitpick) | 56 | TypeScript | Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks. |
+| [IndigoSeaFlow/kali-nethunter-rootless-app](https://github.com/IndigoSeaFlow/kali-nethunter-rootless-app) | 44 | Python | Kali NetHunter Rootless App is a mobile penetration testing platform that runs a full Kali Linux ... |
 
 ## 🐹 Go Projects
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [Falknat/VoxAuth](https://github.com/Falknat/VoxAuth) | 175 | Go | Confirm logins and actions on your site from your phone — with one swipe. |
-| [AlexHash847/kernix](https://github.com/AlexHash847/kernix) | 87 | Go | Self-hosted web console for Linux servers: live host overview plus systemd, Docker and kernel-tun... |
-| [proofofian/spendgate](https://github.com/proofofian/spendgate) | 65 | Go | A Cosmos SDK layer 1 where AI agents can spend from an owner's account only within on-chain limit... |
-| [AFK-in-RL/tsubasa](https://github.com/AFK-in-RL/tsubasa) | 45 | Go | A UDP tunnel and VPN for bad network paths: rebuilds lost packets instead of waiting for them, us... |
-| [babarot/rex-workspaces](https://github.com/babarot/rex-workspaces) | 40 | Go | A Rex plugin: a session per Git repository, and in it a tab per worktree, removed once its work i... |
-| [AFK-in-RL/yamabiko](https://github.com/AFK-in-RL/yamabiko) | 20 | Go | A VPN client for Windows and Linux, built on tsubasa: all traffic or chosen apps through your own... |
-| [aveigavazquez/dns-bypass-check](https://github.com/aveigavazquez/dns-bypass-check) | 19 | Go | Pi-hole not blocking ads on Android, smart TVs or some devices? Detects every way your network le... |
-| [maile456/cognivm](https://github.com/maile456/cognivm) | 16 | Go | Local memory for personal AI assistants. Keep private notes on your device, approve what appears ... |
+| [Waddah0-0/gemini-pc-mcp](https://github.com/Waddah0-0/gemini-pc-mcp) | 60 | Go | Control your Windows or Linux PC from Gemini on your phone or browser. A single-binary Go MCP ser... |
+| [clawpai/CDT-ecs](https://github.com/clawpai/CDT-ecs) | 60 | Go | 阿里云 ECS & CDT 智能流量守卫与多机编排控制台 — 三口径流量熔断 · 4步无损换EIP(含共享带宽包) · 时刻表/按月换班 · 单机保活 · 多域名DNS · 独立Bark推送 |
+| [ngoducthangqt-maker/Morign](https://github.com/ngoducthangqt-maker/Morign) | 49 | Go | AI chat backend with knowledge base Q&A, MCP tools, and OAuth authentication |
+| [StinkyPeach/clash-moon](https://github.com/StinkyPeach/clash-moon) | 47 | Go | A modern Mihomo GUI based on mygo. |
+| [wspl/hollow](https://github.com/wspl/hollow) | 42 | Go | Local-first, end-to-end encrypted cloud storage engine in Go: virtual drive, serverless CRDT sync... |
+| [apy-2007/Kubelearn](https://github.com/apy-2007/Kubelearn) | 42 | Go | Hands-on Kubernetes practice lab for CKS, CKNE and CKA/CKAD: solve tasks on a local kind cluster ... |
+| [SignalGate/signalgate](https://github.com/SignalGate/signalgate) | 39 | Go | Adaptive clustering of loose device fingerprints by conversion, to stop botnets from farming your... |
+| [goodspb/repobento](https://github.com/goodspb/repobento) | 26 | Go | Bundle local git repos into shareable workspaces for coding agents like Claude Code, Codex and Ge... |
 
 ## 🛠️ Developer Tools & CLI
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 6,723 | Python | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ... |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 1,910 | — | A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-... |
-| [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | 1,348 | — | Open Factory Spec is an open, declarative specification for building software factories. |
-| [xsser/agx](https://github.com/xsser/agx) | 552 | Python | 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravi... |
-| [Jonnyhlkw/muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) | 375 | Python | Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track t... |
-| [crispens/fanqiecli](https://github.com/crispens/fanqiecli) | 262 | Shell | 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill / Fanqie Novel Downloader |
-| [shegongkuAPI/sgk-api-docs](https://github.com/shegongkuAPI/sgk-api-docs) | 168 | Python | 聚合了百亿级真实泄露数据的查询API |
-| [brunnojob/stackatlas](https://github.com/brunnojob/stackatlas) | 135 | TypeScript | Local-first developer control plane & context-switching cockpit. Pick up any project where you le... |
+| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | 877 | TypeScript | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、G... |
+| [best-deep-sand-402/topaz-gigapixel-ai-7](https://github.com/best-deep-sand-402/topaz-gigapixel-ai-7) | 398 | Rust | Topaz Gigapixel AI 7 is Topaz Labs' image upscaling software for Windows, rebuilding low-resoluti... |
+| [Svetlanagibson/lost-marble-moho-pro-14](https://github.com/Svetlanagibson/lost-marble-moho-pro-14) | 395 | Rust | Lost Marble Moho Pro 14; 2D vector animation suite for Windows desktop; bone rigging, smart mesh ... |
+| [codebearnet984/newbluefx-totalfx](https://github.com/codebearnet984/newbluefx-totalfx) | 395 | Rust | Newbluefx Totalfx; GPU video effects suite for the Windows desktop; 300+ filters and transitions,... |
+| [Chetanm51/prodad-mercalli-v6](https://github.com/Chetanm51/prodad-mercalli-v6) | 394 | Rust | Stabilizes shaky footage and removes rolling shutter distortion in the Windows video editor Proda... |
+| [binkljinokef/tesla-stock](https://github.com/binkljinokef/tesla-stock) | 394 | Python | tesla stock analysis CLI: open-source Python tool for TSLA price action, RSI(14), SMA20/50, annua... |
+| [brooksrekha/movavi-video-editor-2025-plus](https://github.com/brooksrekha/movavi-video-editor-2025-plus) | 394 | Rust | For video creators, Movavi Video Editor 2025 Plus is the Windows application that cuts, trims, an... |
+| [yyexee/nasdaq](https://github.com/yyexee/nasdaq) | 393 | Python | nasdaq CLI: open-source Python toolkit that reports Nasdaq Composite (IXIC) and Nasdaq-100 (NDX) ... |
 
 ## ⚙️ DevOps & Infrastructure
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [brunnojob/stackatlas](https://github.com/brunnojob/stackatlas) | 135 | TypeScript | Local-first developer control plane & context-switching cockpit. Pick up any project where you le... |
-| [AlexHash847/kernix](https://github.com/AlexHash847/kernix) | 87 | Go | Self-hosted web console for Linux servers: live host overview plus systemd, Docker and kernel-tun... |
-| [Hazrat-Ali9/Deployment-Solution](https://github.com/Hazrat-Ali9/Deployment-Solution) | 56 | — | ⚽ Deployment ⚾ Solution 🥎 is 🏀 a 🏐 comprehensive 🏈 DevOps 🏉 and 🎳 deployment 🕹 engineering 🥊 know... |
-| [herawais/zillsh](https://github.com/herawais/zillsh) | 22 | TypeScript | Zillsh: Manage Odoo Instances with Freedom |
-| [Shadowveadapt/SSH-Key-Config-Profile-Switcher](https://github.com/Shadowveadapt/SSH-Key-Config-Profile-Switcher) | 20 | — | SSH Key & `~/.ssh/config` Host Profile Manager for Windows 10/11: Organize multiple GitHub/GitLab... |
-| [MatterMotorman/Git-MultiRepo-Status-Dashboard](https://github.com/MatterMotorman/Git-MultiRepo-Status-Dashboard) | 20 | — | Multi-Repository Git Status & Sync Dashboard for Windows 10/11: Check dirty branches, unpushed co... |
-| [WaveGumshoePropagate/WSL2-Docker-VHDX-Disk-Compactor](https://github.com/WaveGumshoePropagate/WSL2-Docker-VHDX-Disk-Compactor) | 20 | — | WSL2 & Docker Desktop VHDX Space Reclaimer for Windows 10/11: Safely compact bloated `ext4.vhdx` ... |
-| [m44soroush/ceph-upmapper](https://github.com/m44soroush/ceph-upmapper) | 15 | Python | Ceph backfill and recovery tool: see how far each PG backfill really is, drain full OSDs, remove ... |
+| [ZeeMaicee/project-blueprint](https://github.com/ZeeMaicee/project-blueprint) | 109 | Perl | Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Co... |
+| [apy-2007/Kubelearn](https://github.com/apy-2007/Kubelearn) | 42 | Go | Hands-on Kubernetes practice lab for CKS, CKNE and CKA/CKAD: solve tasks on a local kind cluster ... |
+| [prateekjaindev/90DaysOfInference](https://github.com/prateekjaindev/90DaysOfInference) | 9 | Astro | Learning to serve LLMs in production, in public. 90 days of LLM inference for DevOps, platform an... |
+| [liczi-tech/runner-router](https://github.com/liczi-tech/runner-router) | 8 | Go | Overflow for self-hosted GitHub Actions runners: keeps RUNS_ON (an org or repository variable) po... |
+| [GMSSH/gm-waf](https://github.com/GMSSH/gm-waf) | 7 | Shell | Free Web Application Firewall (WAF) for Host Nginx — OWASP CRS v4 compatible + Go semantic engine... |
+| [dengel-dev/kaien](https://github.com/dengel-dev/kaien) | 6 | Rust | Self-hosted deployments with automatic HTTPS, rollbacks and private previews for coding agents. O... |
+| [sjxx-pixel/AgentOps-Flow](https://github.com/sjxx-pixel/AgentOps-Flow) | 5 | Python | Local-first CI/CD, deterministic AI evaluation, 5-state quality gates, and controlled delivery fo... |
+| [oyedelemartins480-lab/github-actions-recipes](https://github.com/oyedelemartins480-lab/github-actions-recipes) | 4 | Python | GitHub Actions workflows you can copy, each one explained |
 
 <!-- TRENDING:END -->
 
