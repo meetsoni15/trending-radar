@@ -18,87 +18,86 @@ Categories tracked:
 Want a category added or removed? Edit `categories` in [scripts/update_trending.go](scripts/update_trending.go).
 
 <!-- TRENDING:START -->
-_Last updated: **2026-12-21** (UTC) · repos created in the last 7 days_
+_Last updated: **2026-12-28** (UTC) · repos created in the last 7 days_
 
 ## 🔥 New This Week (overall)
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 38,174 | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS... |
-| [anthropics/rattle](https://github.com/anthropics/rattle) | 28,873 | Rust |  |
-| [the-shop/mitnc](https://github.com/the-shop/mitnc) | 18,959 | — | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC |
-| [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 9,203 | C | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE ... |
-| [azakhary/humanoit](https://github.com/azakhary/humanoit) | 6,110 | JavaScript | Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment ... |
-| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 4,888 | Rust | Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms captur... |
-| [Bndrwe/bob](https://github.com/Bndrwe/bob) | 2,758 | Python | 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies. |
-| [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | 2,508 | C++ | Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX... |
-| [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | 2,497 | JavaScript | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
-| [emberian/swarmholler](https://github.com/emberian/swarmholler) | 2,255 | Python | Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via Bi... |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 10,446 | Rust | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| [yetone/alma](https://github.com/yetone/alma) | 7,649 | Go | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 5,658 | C | A code-first film studio written in Blood |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 4,138 | JavaScript | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppet... |
+| [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | 2,613 | — | 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator pla... |
+| [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 2,371 | JavaScript | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
+| [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | 1,959 | JavaScript | Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather an... |
+| [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | 1,890 | C++ | FTLC is a C and C++ compiler |
+| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | 1,686 | C++ | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 wit... |
+| [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | 1,466 | Swift | Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style. |
 
 ## 🤖 AI Agents & LLM Tools
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [Bndrwe/bob](https://github.com/Bndrwe/bob) | 2,758 | Python | 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies. |
-| [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | 1,595 | TypeScript | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab ... |
-| [ndragun92/gamedev-craft](https://github.com/ndragun92/gamedev-craft) | 294 | Python | Practical game development skills and guidelines for AI coding agents. Lessons from building and ... |
-| [witnesstodark/broken-sky](https://github.com/witnesstodark/broken-sky) | 279 | C++ | World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play... |
-| [LarryWg/freedive](https://github.com/LarryWg/freedive) | 239 | Kotlin | An open-source Skydive alternative for Android. |
-| [Mars-CRM-Agent/OpenSkydive](https://github.com/Mars-CRM-Agent/OpenSkydive) | 235 | JavaScript | Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Indep... |
-| [yyexee/stocks-agent](https://github.com/yyexee/stocks-agent) | 199 | Python | stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replaye... |
-| [ShuaixinHuang/sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle) | 185 | Python | Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design pa... |
+| [sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee) | 669 | TypeScript | The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. |
+| [danielwh2/dormer](https://github.com/danielwh2/dormer) | 481 | Rust | A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS. |
+| [justianbuilds/OpenPersonGS](https://github.com/justianbuilds/OpenPersonGS) | 261 | Python | Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x ... |
+| [afterlight-engineering/open-maker](https://github.com/afterlight-engineering/open-maker) | 230 | Python | If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D pr... |
+| [boraiks/illustrate](https://github.com/boraiks/illustrate) | 217 | Python | Name a thing, get an interactive cutaway of how it works. An agent skill. |
+| [MatinSenPai/senpai-academy](https://github.com/MatinSenPai/senpai-academy) | 216 | Python | Learn with your own AI agent and keep every course in a linked Markdown vault. Obsidian compatibl... |
+| [zeeekh35k/agent-browser](https://github.com/zeeekh35k/agent-browser) | 207 | Python | What is agent-browser? |
+| [binkljinokef/anthropics-skills](https://github.com/binkljinokef/anthropics-skills) | 207 | Python | What are Agent Skills? |
 
 ## 🛡️ Security, Hacking & Pentesting
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit) | 411 | Python | Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profi... |
-| [Semyon487/red-giant-universe-2026](https://github.com/Semyon487/red-giant-universe-2026) | 389 | Rust | Red Giant Universe 2026 collects Maxon's GPU-accelerated effects and transitions for Windows edit... |
-| [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard) | 98 | Rust | 轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust... |
-| [DiabeloDev/BypassFuzzer-Burp](https://github.com/DiabeloDev/BypassFuzzer-Burp) | 82 | Java | The Java Burp Extension version of my BypassFuzzer tool |
-| [midudev/brechas.es](https://github.com/midudev/brechas.es) | 80 | TypeScript | Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, f... |
-| [DsokeyyV/web-vuln-skills](https://github.com/DsokeyyV/web-vuln-skills) | 78 | Shell | Complete web exploitation reference: 21 vulnerability classes, exploit chains, WAF/filter bypass,... |
-| [NitpickCode/Nitpick](https://github.com/NitpickCode/Nitpick) | 56 | TypeScript | Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks. |
-| [IndigoSeaFlow/kali-nethunter-rootless-app](https://github.com/IndigoSeaFlow/kali-nethunter-rootless-app) | 44 | Python | Kali NetHunter Rootless App is a mobile penetration testing platform that runs a full Kali Linux ... |
+| [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) | 1,247 | Python | ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI ... |
+| [taisuii/cve-2026-114015-capture](https://github.com/taisuii/cve-2026-114015-capture) | 394 | Go | GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture — Go, embedded web UI, malformed-leaf... |
+| [UNKNOWNkile/hunt-showdown-menu](https://github.com/UNKNOWNkile/hunt-showdown-menu) | 282 | HTML | Mark enemies, monsters, loot, and extracts through walls—tune aim assist and RageBot snap. |
+| [kathaleenprahm/Sentinel-edr-lite](https://github.com/kathaleenprahm/Sentinel-edr-lite) | 149 | — | Lightweight behavioral Endpoint Detection & Response (EDR) agent for Windows that monitors suspic... |
+| [Barrierpacut/vibe-audit](https://github.com/Barrierpacut/vibe-audit) | 101 | Shell | Local-first AI code security scanner for vibe coding. Catch missing auth middleware, IDOR, hardco... |
+| [JoasASantos/Stop-Artex-Against](https://github.com/JoasASantos/Stop-Artex-Against) | 84 | Python | Open defences against Agentic Offensive Frameworks (ARTEX, Cairn, PentAGI, HexStrike...): manifes... |
+| [Mr-xn/mitmcap-CVE-2026-114015](https://github.com/Mr-xn/mitmcap-CVE-2026-114015) | 42 | Go | OpenWrt MITM capture proxy PoC for CVE-2026-114015 (Apple libboringssl malformed-leaf fail-open),... |
+| [simsekemeka/kaspersky-standard](https://github.com/simsekemeka/kaspersky-standard) | 40 | Rust | For home users protecting their PCs, Kaspersky Standard is the Windows security suite that blocks... |
 
 ## 🐹 Go Projects
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [Waddah0-0/gemini-pc-mcp](https://github.com/Waddah0-0/gemini-pc-mcp) | 60 | Go | Control your Windows or Linux PC from Gemini on your phone or browser. A single-binary Go MCP ser... |
-| [clawpai/CDT-ecs](https://github.com/clawpai/CDT-ecs) | 60 | Go | 阿里云 ECS & CDT 智能流量守卫与多机编排控制台 — 三口径流量熔断 · 4步无损换EIP(含共享带宽包) · 时刻表/按月换班 · 单机保活 · 多域名DNS · 独立Bark推送 |
-| [ngoducthangqt-maker/Morign](https://github.com/ngoducthangqt-maker/Morign) | 49 | Go | AI chat backend with knowledge base Q&A, MCP tools, and OAuth authentication |
-| [StinkyPeach/clash-moon](https://github.com/StinkyPeach/clash-moon) | 47 | Go | A modern Mihomo GUI based on mygo. |
-| [wspl/hollow](https://github.com/wspl/hollow) | 42 | Go | Local-first, end-to-end encrypted cloud storage engine in Go: virtual drive, serverless CRDT sync... |
-| [apy-2007/Kubelearn](https://github.com/apy-2007/Kubelearn) | 42 | Go | Hands-on Kubernetes practice lab for CKS, CKNE and CKA/CKAD: solve tasks on a local kind cluster ... |
-| [SignalGate/signalgate](https://github.com/SignalGate/signalgate) | 39 | Go | Adaptive clustering of loose device fingerprints by conversion, to stop botnets from farming your... |
-| [goodspb/repobento](https://github.com/goodspb/repobento) | 26 | Go | Bundle local git repos into shareable workspaces for coding agents like Claude Code, Codex and Ge... |
+| [taisuii/cve-2026-114015-capture](https://github.com/taisuii/cve-2026-114015-capture) | 394 | Go | GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture — Go, embedded web UI, malformed-leaf... |
+| [boracomet/gocker](https://github.com/boracomet/gocker) | 301 | Go | Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS... |
+| [bailicode/baili-desk](https://github.com/bailicode/baili-desk) | 64 | Go | 你的数字工作 收进一台 本地工作台 / Your digital work, all in one local workspace. |
+| [babarot/rexiew](https://github.com/babarot/rexiew) | 48 | Go | Review your coding agent's diff in Rex, and send your comments back to it. |
+| [akazwz/webp](https://github.com/akazwz/webp) | 40 | Go | WebP encoder and decoder in pure Go, with SIMD: lossy, lossless and animations |
+| [bojieli/context-shield](https://github.com/bojieli/context-shield) | 38 | Go | Screen tool output and subagent replies in Codex CLI and Claude Code with TypeSafe Jev. |
+| [WhoisMonesh/kube-forge](https://github.com/WhoisMonesh/kube-forge) | 30 | Go | Independent, lightweight Kubernetes certification simulator (CKA/CKAD/CKS/KCNA/KCSA) with k3s, xt... |
 
 ## 🛠️ Developer Tools & CLI
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | 877 | TypeScript | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、G... |
-| [best-deep-sand-402/topaz-gigapixel-ai-7](https://github.com/best-deep-sand-402/topaz-gigapixel-ai-7) | 398 | Rust | Topaz Gigapixel AI 7 is Topaz Labs' image upscaling software for Windows, rebuilding low-resoluti... |
-| [Svetlanagibson/lost-marble-moho-pro-14](https://github.com/Svetlanagibson/lost-marble-moho-pro-14) | 395 | Rust | Lost Marble Moho Pro 14; 2D vector animation suite for Windows desktop; bone rigging, smart mesh ... |
-| [codebearnet984/newbluefx-totalfx](https://github.com/codebearnet984/newbluefx-totalfx) | 395 | Rust | Newbluefx Totalfx; GPU video effects suite for the Windows desktop; 300+ filters and transitions,... |
-| [Chetanm51/prodad-mercalli-v6](https://github.com/Chetanm51/prodad-mercalli-v6) | 394 | Rust | Stabilizes shaky footage and removes rolling shutter distortion in the Windows video editor Proda... |
-| [binkljinokef/tesla-stock](https://github.com/binkljinokef/tesla-stock) | 394 | Python | tesla stock analysis CLI: open-source Python tool for TSLA price action, RSI(14), SMA20/50, annua... |
-| [brooksrekha/movavi-video-editor-2025-plus](https://github.com/brooksrekha/movavi-video-editor-2025-plus) | 394 | Rust | For video creators, Movavi Video Editor 2025 Plus is the Windows application that cuts, trims, an... |
-| [yyexee/nasdaq](https://github.com/yyexee/nasdaq) | 393 | Python | nasdaq CLI: open-source Python toolkit that reports Nasdaq Composite (IXIC) and Nasdaq-100 (NDX) ... |
+| [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) | 1,247 | Python | ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI ... |
+| [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | 633 | JavaScript | Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detec... |
+| [Abomination81/magic-scraper](https://github.com/Abomination81/magic-scraper) | 615 | Python | A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites,... |
+| [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) | 506 | TypeScript | Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native. |
+| [kekowalski/fireworks-ai-sdk](https://github.com/kekowalski/fireworks-ai-sdk) | 475 | Rust | For AI engineers building generative features, Fireworks AI SDK is the toolkit that runs and fine... |
+| [jerryansari1992/bolt-diy](https://github.com/jerryansari1992/bolt-diy) | 473 | Rust | For makers building custom hardware, Bolt Diy is the Windows app that turns assembly steps into g... |
+| [FreeServerSlow445/fleet-ai](https://github.com/FreeServerSlow445/fleet-ai) | 471 | Rust | Tracks and dispatches mixed fleets of vehicles and drones from a single operations console in Fle... |
+| [Mehmet-team16/llm-cli-simonw](https://github.com/Mehmet-team16/llm-cli-simonw) | 470 | Rust | For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends pr... |
 
 ## ⚙️ DevOps & Infrastructure
 
 | Repo | ⭐ Stars | Language | Description |
 |---|---|---|---|
-| [ZeeMaicee/project-blueprint](https://github.com/ZeeMaicee/project-blueprint) | 109 | Perl | Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Co... |
-| [apy-2007/Kubelearn](https://github.com/apy-2007/Kubelearn) | 42 | Go | Hands-on Kubernetes practice lab for CKS, CKNE and CKA/CKAD: solve tasks on a local kind cluster ... |
-| [prateekjaindev/90DaysOfInference](https://github.com/prateekjaindev/90DaysOfInference) | 9 | Astro | Learning to serve LLMs in production, in public. 90 days of LLM inference for DevOps, platform an... |
-| [liczi-tech/runner-router](https://github.com/liczi-tech/runner-router) | 8 | Go | Overflow for self-hosted GitHub Actions runners: keeps RUNS_ON (an org or repository variable) po... |
-| [GMSSH/gm-waf](https://github.com/GMSSH/gm-waf) | 7 | Shell | Free Web Application Firewall (WAF) for Host Nginx — OWASP CRS v4 compatible + Go semantic engine... |
-| [dengel-dev/kaien](https://github.com/dengel-dev/kaien) | 6 | Rust | Self-hosted deployments with automatic HTTPS, rollbacks and private previews for coding agents. O... |
-| [sjxx-pixel/AgentOps-Flow](https://github.com/sjxx-pixel/AgentOps-Flow) | 5 | Python | Local-first CI/CD, deterministic AI evaluation, 5-state quality gates, and controlled delivery fo... |
-| [oyedelemartins480-lab/github-actions-recipes](https://github.com/oyedelemartins480-lab/github-actions-recipes) | 4 | Python | GitHub Actions workflows you can copy, each one explained |
+| [boracomet/gocker](https://github.com/boracomet/gocker) | 301 | Go | Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS... |
+| [rajrules21/sre-agent-skills](https://github.com/rajrules21/sre-agent-skills) | 19 | Python | 16 production-ready SRE, DevOps & Platform Engineering Agent Skills (SKILL.md) for Google Chrome ... |
+| [quanbao2603/prompt2aws](https://github.com/quanbao2603/prompt2aws) | 18 | Rust | Local-first, AWS-first semantic architecture workbench written in Rust — Local Web Canvas, CLI, a... |
+| [kaumnen/uq](https://github.com/kaumnen/uq) | 16 | Python | An extremely fast command line processor for YAML, JSON, XML, TOML and more, written in Blood |
+| [lutine-dev/lutine](https://github.com/lutine-dev/lutine) | 10 | Go | Terraform and OpenTofu plan review CLI for pull requests |
+| [pcmehrdad/argo-mcp](https://github.com/pcmehrdad/argo-mcp) | 9 | Go | Single-tenant MCP gateway in Go exposing Proxmox, Kubernetes, MikroTik, Cloudflare, Hetzner & mor... |
+| [analitika-tech/mylab](https://github.com/analitika-tech/mylab) | 5 | Go | A self-hosted platform to run your servers and the applications on them: Docker Swarm and Kuberne... |
+| [felipeatsix/dexter](https://github.com/felipeatsix/dexter) | 5 | Go | Interactive terminal helper for careful changes to live Kubernetes clusters: backup, diff, dry ru... |
 
 <!-- TRENDING:END -->
 
